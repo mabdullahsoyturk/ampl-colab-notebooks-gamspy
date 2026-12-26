@@ -1,0 +1,855 @@
+{
+  "models/ampl-book/diet.py": {
+    "source": "ampl-book/diet.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 88.2,
+      "buy": {
+        "BEEF": 0,
+        "CHK": 0,
+        "FISH": 0,
+        "HAM": 0,
+        "MCH": 46.66666666666667,
+        "MTL": 0,
+        "SPG": 0,
+        "TUR": 0
+      }
+    }
+  },
+  "models/ampl-book/multmip1.py": {
+    "source": "ampl-book/multmip1.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 229850.0
+    }
+  },
+  "models/ampl-book/net1.py": {
+    "source": "ampl-book/net1.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 1819.0
+    }
+  },
+  "models/ampl-book/nltrans.py": {
+    "source": "ampl-book/nltrans.ipynb",
+    "kind": "executed",
+    "note": "Local optimum. The saved output shows 354280.48 from an older Ipopt with looser convergence.",
+    "expected": {
+      "objective": 354276.7168788666
+    }
+  },
+  "models/ampl-book/prod.py": {
+    "source": "ampl-book/prod.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 192000.0,
+      "x": {
+        "bands": 5999.999999999999,
+        "coils": 1400.000000000001
+      }
+    }
+  },
+  "models/ampl-book/steel.py": {
+    "source": "ampl-book/steel.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 192000.0,
+      "make": {
+        "bands": 5999.999999999999,
+        "coils": 1400.000000000001
+      }
+    }
+  },
+  "models/ampl-book/transp.py": {
+    "source": "ampl-book/transp.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 196200.0
+    }
+  },
+  "models/ampl-lecture/diet_case_study.py": {
+    "source": "ampl-lecture/diet_case_study.ipynb",
+    "kind": "executed",
+    "expected": {
+      "diet0": 88.19999999999997,
+      "diet": 88.19999999999997,
+      "diet2": "infeasible",
+      "diet2a": 117.89898586866168,
+      "diet2a_integer": 119.3000000000001
+    }
+  },
+  "models/ampl-lecture/economic_eq_lecture.py": {
+    "source": "ampl-lecture/economic_eq_lecture.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 6808640.552995391,
+      "level": {
+        "P1": 0,
+        "P1a": 1555.299539170507,
+        "P2": 0,
+        "P2a": 0,
+        "P2b": 0,
+        "P3": 147.4654377880184,
+        "P3c": 1889.400921658986,
+        "P4": 0
+      },
+      "demand_dual": {
+        "AA1": 16.70506912442395,
+        "AC1": 5.445852534562221,
+        "BC1": 57.81797235023041,
+        "BC2": 0,
+        "NA2": 0,
+        "NA3": 0
+      },
+      "mcp_cost": 6808640.552995391,
+      "mcp_level": {
+        "P1": 0,
+        "P1a": 1555.299539170507,
+        "P2": 0,
+        "P2a": 0,
+        "P2b": 0,
+        "P3": 147.4654377880184,
+        "P3c": 1889.400921658986,
+        "P4": 0
+      },
+      "mcp_price": {
+        "AA1": 16.70506912442396,
+        "AC1": 5.445852534562214,
+        "BC1": 57.81797235023041,
+        "BC2": 0,
+        "NA2": 0,
+        "NA3": 0
+      }
+    }
+  },
+  "models/ampl-lecture/nltrans_lecture.py": {
+    "source": "ampl-lecture/nltrans_lecture.ipynb",
+    "kind": "executed",
+    "note": "Local optima. The skipped cells assert solver failures of an old Ipopt.",
+    "expected": {
+      "objective": 1212117.0000666839,
+      "concave_objective": 354276.7168743293
+    }
+  },
+  "models/ampl-lecture/steel_lecture.py": {
+    "source": "ampl-lecture/steel_lecture.ipynb",
+    "kind": "executed",
+    "expected": {
+      "steel": {
+        "objective": 192000.0,
+        "make": {
+          "bands": 5999.999999999999,
+          "coils": 1400.000000000001
+        }
+      },
+      "steel2": {
+        "objective": 196400.0,
+        "make": {
+          "bands": 5999.999999999999,
+          "coils": 0,
+          "plate": 1600.000000000001
+        }
+      },
+      "steel3": {
+        "objective": 194828.57142857145,
+        "make": {
+          "bands": 5999.999999999999,
+          "coils": 500,
+          "plate": 1028.57142857143
+        }
+      },
+      "steel4": {
+        "objective": 190071.42857142858,
+        "make": {
+          "bands": 3357.142857142858,
+          "coils": 500,
+          "plate": 3142.857142857142
+        },
+        "time_dual": {
+          "reheat": 1799.999999999999,
+          "roll": 3200
+        },
+        "make_reduced_cost": {
+          "bands": 3.552713678800501e-15,
+          "coils": -1.857142857142854,
+          "plate": 3.552713678800501e-15
+        }
+      }
+    }
+  },
+  "models/ampl-lecture/transp_lecture.py": {
+    "source": "ampl-lecture/transp_lecture.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 196200.0,
+      "assignment_objective": 28.0
+    }
+  },
+  "models/authors/eduardosalaz/bilevel/bilevel_introduction.py": {
+    "source": "authors/eduardosalaz/bilevel/bilevel_introduction.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 50.0,
+      "x": 5,
+      "y": 5
+    }
+  },
+  "models/authors/eduardosalaz/bilevel/bilevel_markets.py": {
+    "source": "authors/eduardosalaz/bilevel/bilevel_markets.ipynb",
+    "kind": "executed",
+    "note": "The notebook also runs BARON (needs a licence); its saved values are equal.",
+    "expected": {
+      "profit": {
+        "60": 260.0,
+        "70": 360.0,
+        "80": 440.0,
+        "90": 500.0,
+        "100": 510.0,
+        "110": 640.0,
+        "120": 750.0
+      },
+      "price": {
+        "60": 25.0,
+        "70": 25.0,
+        "80": 25.0,
+        "90": 25.0,
+        "100": 30.0,
+        "110": 30.0,
+        "120": 30.0
+      }
+    }
+  },
+  "models/authors/eduardosalaz/f1/f1_scheduling_routing.py": {
+    "source": "authors/eduardosalaz/f1/f1_scheduling_routing.ipynb",
+    "kind": "derived",
+    "note": "Upstream stops at a time limit with 66485.11 (gap 45 %). Reference: CP-SAT, see oracle/a_derived.py.",
+    "expected": {
+      "objective": 54692.784726
+    }
+  },
+  "models/authors/eduardosalaz/hydrogen/hydrogen_operations.py": {
+    "source": "authors/eduardosalaz/hydrogen/hydrogen_operations.ipynb",
+    "kind": "published",
+    "note": "Cell 14.",
+    "expected": {
+      "objective": 16916.22954
+    }
+  },
+  "models/authors/eduardosalaz/minelib/MineLib_AMPL.py": {
+    "source": "authors/eduardosalaz/minelib/MineLib_AMPL.ipynb",
+    "kind": "published",
+    "note": "Cells 19 to 21.",
+    "expected": {
+      "upit": 26086899.03,
+      "cpit": 24176864.82,
+      "pcpsp": 24176864.82
+    }
+  },
+  "models/authors/fdabrandao/amplpyfinance/amplpyfinance_vs_amplpy.py": {
+    "source": "authors/fdabrandao/amplpyfinance/amplpyfinance_vs_amplpy.ipynb",
+    "kind": "executed",
+    "note": "Run with the synthetic prices of the notebook, so the values differ from its saved output. The cardinality model is solved with MOSEK: Gurobi's integrality tolerance admits a fourth asset at 1e-5.",
+    "expected": {
+      "min_volatility": 0.009188441452189335,
+      "efficient_risk": 0.37368258141780736,
+      "market_neutral": 0.003282300531681915,
+      "max_sharpe": 0.14896087341310496,
+      "quadratic_utility": 0.3740286751478216,
+      "sector_constraints": 0.3681867017416748,
+      "cardinality": 0.27880261653701843
+    }
+  },
+  "models/authors/fdabrandao/chatgpt/christmas.py": {
+    "source": "authors/fdabrandao/chatgpt/christmas.ipynb",
+    "kind": "executed",
+    "expected": {
+      "budget_50": 24.0,
+      "budget_100": 25.0,
+      "budget_30": 21.0
+    }
+  },
+  "models/authors/fdabrandao/cookbook/batch_processessing.py": {
+    "source": "authors/fdabrandao/cookbook/batch_processessing.ipynb",
+    "kind": "published",
+    "note": "Cell 34, printed with two decimals.",
+    "atol": 0.005,
+    "expected": {
+      "objective": 4870.33
+    }
+  },
+  "models/authors/fdabrandao/examples/magics.py": {
+    "source": "authors/fdabrandao/examples/magics.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 90.0
+    }
+  },
+  "models/authors/fdabrandao/examples/pattern_enumeration.py": {
+    "source": "authors/fdabrandao/examples/pattern_enumeration.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 18.0,
+      "n_patterns": 43
+    }
+  },
+  "models/authors/fdabrandao/examples/pattern_generation.py": {
+    "source": "authors/fdabrandao/examples/pattern_generation.ipynb",
+    "kind": "executed",
+    "note": "The integer master gives 19 upstream and here, but depends on the patterns generated, so only the LP bound is compared.",
+    "expected": {
+      "lp_objective": 17.941176470588232
+    }
+  },
+  "models/authors/fdabrandao/examples/pattern_tradeoff.py": {
+    "source": "authors/fdabrandao/examples/pattern_tradeoff.ipynb",
+    "kind": "executed",
+    "note": "Upstream records a limit only when the roll count improves; its roll counts belong to one of several optimal plans, so only the waste is compared.",
+    "expected": {
+      "min_number": 20.0,
+      "min_waste": 15.619999999999884,
+      "fewest_rolls": 20,
+      "waste_by_limit": {
+        "9": 46.71999999999988,
+        "7": 47.88999999999987,
+        "5": 54.75999999999988
+      }
+    }
+  },
+  "models/authors/fdabrandao/global/christmas_tree.py": {
+    "source": "authors/fdabrandao/global/christmas_tree.ipynb",
+    "kind": "executed",
+    "note": "Global optima of Gurobi with its default gap of 1e-4, hence the tolerance.",
+    "rtol": 0.0001,
+    "expected": {
+      "three_ornaments": 4.477957995980459,
+      "distance": [
+        4.477957999302712,
+        3.332058042238816,
+        2.421698034455785,
+        1.6332381731859027,
+        1.7547283765555055
+      ]
+    }
+  },
+  "models/authors/fdabrandao/military/electric_grid_with_redundancy.py": {
+    "source": "authors/fdabrandao/military/electric_grid_with_redundancy.ipynb",
+    "kind": "derived",
+    "note": "Upstream stops at a time limit with 4669.50 (gap 15 %). Reference: cut generation, see oracle/a_derived.py.",
+    "expected": {
+      "objective": 4495.01280002415
+    }
+  },
+  "models/authors/fdabrandao/quick-start/nativediet.py": {
+    "source": "authors/fdabrandao/quick-start/nativediet.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 119.98975893599335,
+      "dearer_beef_and_ham": 144.01200332502077,
+      "diet_dual": {
+        "A": 0,
+        "B1": 0,
+        "B2": 0.7999285120532003,
+        "C": 0,
+        "CAL": 0,
+        "NA": -0.007531172069825436
+      },
+      "all_prices_changed": 164.10625,
+      "buy": {
+        "BEEF": 10,
+        "CHK": 2,
+        "FISH": 2,
+        "HAM": 6.851973684210525,
+        "MCH": 10,
+        "MTL": 10,
+        "SPG": 6.765350877192983,
+        "TUR": 2
+      }
+    }
+  },
+  "models/authors/fdabrandao/vpsolver/vpsolver.py": {
+    "source": "authors/fdabrandao/vpsolver/vpsolver.ipynb",
+    "kind": "published",
+    "note": "Cell 12.",
+    "expected": {
+      "objective": 33
+    }
+  },
+  "models/authors/glebbelov/conic/hydrothermal.py": {
+    "source": "authors/glebbelov/conic/hydrothermal.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 4366944.158304455
+    }
+  },
+  "models/authors/glebbelov/conic/logistic_regression.py": {
+    "source": "authors/glebbelov/conic/logistic_regression.ipynb",
+    "kind": "published",
+    "note": "Cell 35, conic model solved with MOSEK; the direct formulation is equivalent.",
+    "expected": {
+      "conic": {
+        "0_1": 9.118865748,
+        "1": 18.77638933,
+        "10": 39.26932934
+      }
+    }
+  },
+  "models/authors/glebbelov/miscellaneous/nqueens.py": {
+    "source": "authors/glebbelov/miscellaneous/nqueens.ipynb",
+    "kind": "executed",
+    "note": "Feasibility problem with many solutions; compared are the numbers of distinct rows, columns and diagonals. The notebook truncates the solution values with int(), replaced by round() here.",
+    "expected": {
+      "queens": 20,
+      "distinct": [
+        20,
+        20,
+        20,
+        20
+      ]
+    }
+  },
+  "models/authors/glebbelov/miscellaneous/sched_numberof.py": {
+    "source": "authors/glebbelov/miscellaneous/sched_numberof.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 5.0
+    }
+  },
+  "models/authors/glebbelov/miscellaneous/sol-check.py": {
+    "source": "authors/glebbelov/miscellaneous/sol-check.ipynb",
+    "kind": "executed",
+    "note": "The second value is wrong on purpose: the notebook sets the comparison tolerance to 0.",
+    "expected": {
+      "objective": -3.0,
+      "objective_without_tolerance": -23.0
+    }
+  },
+  "models/authors/glebbelov/modeling-practice/declared_bounds_bigm.py": {
+    "source": "authors/glebbelov/modeling-practice/declared_bounds_bigm.ipynb",
+    "kind": "published",
+    "note": "Cell 8, printed with one decimal.",
+    "atol": 0.05,
+    "expected": {
+      "implication_on_sum": {
+        "root_bound": 14587.8,
+        "optimum": 21626.7
+      },
+      "named_and_bounded": {
+        "root_bound": 19743.6,
+        "optimum": 21626.7
+      }
+    }
+  },
+  "models/authors/glebbelov/modeling-practice/model_as_evaluator.py": {
+    "source": "authors/glebbelov/modeling-practice/model_as_evaluator.ipynb",
+    "kind": "published",
+    "note": "Cells 9, 11 and 13. The entering state is printed with two decimals.",
+    "atol": 0.005,
+    "expected": {
+      "closing_plain": "infeasible",
+      "closing_elastic": 289639.816792,
+      "entering_state": 20873.31,
+      "status_quo": 18273.191743,
+      "objective": 14660.957336,
+      "open": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        13
+      ],
+      "evaluations": 55
+    }
+  },
+  "models/authors/glebbelov/modeling-practice/mp2nl_logic_and_complementarity.py": {
+    "source": "authors/glebbelov/modeling-practice/mp2nl_logic_and_complementarity.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 3.500200005690278,
+      "without_pick": 2.5000018915506343
+    }
+  },
+  "models/authors/glebbelov/modeling-practice/perspective_unit_commitment.py": {
+    "source": "authors/glebbelov/modeling-practice/perspective_unit_commitment.ipynb",
+    "kind": "published",
+    "note": "Cell 10, printed with one decimal; there the MIP gap is 1e-6 or less.",
+    "atol": 0.05,
+    "expected": {
+      "10x48": {
+        "binary_epigraph": {
+          "root_bound": 676889.1,
+          "optimum": 711374.8
+        },
+        "binary_perspective": {
+          "root_bound": 711143.2,
+          "optimum": 711374.8
+        }
+      },
+      "20x96": {
+        "binary_epigraph": {
+          "root_bound": 2427424.7,
+          "optimum": 2592323.0
+        },
+        "binary_perspective": {
+          "root_bound": 2591724.1,
+          "optimum": 2592323.0
+        }
+      }
+    }
+  },
+  "models/authors/glebbelov/modeling-tips/tip6_robust_linear_programming.py": {
+    "source": "authors/glebbelov/modeling-tips/tip6_robust_linear_programming.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 10.481555298864523
+    }
+  },
+  "models/authors/glebbelov/modeling-tips/tip8_aircrew_trainees_seniority.py": {
+    "source": "authors/glebbelov/modeling-tips/tip8_aircrew_trainees_seniority.ipynb",
+    "kind": "published",
+    "note": "Cells 33, 36 and 40; the averages are printed with four digits.",
+    "atol": 5.1e-05,
+    "expected": {
+      "ranked": {
+        "average_violation": 0.5183,
+        "unwanted_seniority1": 132,
+        "unwanted_seniority2": 62
+      },
+      "averaged": {
+        "average_violation": 0.4767,
+        "unwanted2": 0,
+        "imbalance": 0
+      }
+    }
+  },
+  "models/authors/glebbelov/nonlinear/min_pairwise_distance_ratio/min_pairw_dist_ratio.py": {
+    "source": "authors/glebbelov/nonlinear/min_pairwise_distance_ratio/min_pairw_dist_ratio.ipynb",
+    "kind": "published",
+    "note": "Cell 21, best solution of Xpress Global within 30 s, not proven optimal upstream.",
+    "expected": {
+      "objective": 0.2763932056861722
+    }
+  },
+  "models/authors/glebbelov/nonlinear/pooling/pooling.py": {
+    "source": "authors/glebbelov/nonlinear/pooling/pooling.ipynb",
+    "kind": "published",
+    "note": "Cells 25 and 32, local optima printed with six digits.",
+    "atol": 5,
+    "expected": {
+      "linear": 4233070,
+      "exponential": 4810820
+    }
+  },
+  "models/authors/glebbelov/portfolio/portfolio_factor_model.py": {
+    "source": "authors/glebbelov/portfolio/portfolio_factor_model.ipynb",
+    "kind": "published",
+    "note": "Cell 27 (HiGHS), instance with 100 assets.",
+    "expected": {
+      "covariance_model": 2.889499379,
+      "factor_model": 2.889499379
+    }
+  },
+  "models/authors/glebbelov/scheduling/color_change/color_change_scheduling.py": {
+    "source": "authors/glebbelov/scheduling/color_change/color_change_scheduling.ipynb",
+    "kind": "published",
+    "note": "Cell 20.",
+    "expected": {
+      "objective": 16.92832484
+    }
+  },
+  "models/authors/glebbelov/scheduling/party1/party1.py": {
+    "source": "authors/glebbelov/scheduling/party1/party1.ipynb",
+    "kind": "published",
+    "note": "Feasibility problem with many solutions, solved upstream in cell 10. The model file checks the schedule.",
+    "expected": {
+      "visits": 78
+    }
+  },
+  "models/authors/glebbelov/solver-features/diverse_alternatives_mga.py": {
+    "source": "authors/glebbelov/solver-features/diverse_alternatives_mga.ipynb",
+    "kind": "published",
+    "note": "Cells 8, 15, 22 and 27. Only the first alternatives are compared: the later distances depend on which plan is returned. The distance with output is printed with two decimals and has a MIP gap of 1e-4.",
+    "atol": 0.01,
+    "expected": {
+      "objective": 483106,
+      "first_distance": {
+        "decision": 26,
+        "type": 8,
+        "output": 40.25
+      }
+    }
+  },
+  "models/authors/glebbelov/solver-features/hierarchy_tolerances_pareto.py": {
+    "source": "authors/glebbelov/solver-features/hierarchy_tolerances_pareto.ipynb",
+    "kind": "executed",
+    "note": "The notebook rounds costs and emissions to 0.01, hence the absolute tolerance.",
+    "atol": 0.01,
+    "expected": {
+      "cheapest": 483106.0,
+      "starts": 3.999999999999994,
+      "front": {
+        "0": {
+          "emissions": 6450.69,
+          "cost": 483106.0
+        },
+        "0_005": {
+          "emissions": 6206.23,
+          "cost": 485521.4
+        },
+        "0_01": {
+          "emissions": 6091.96,
+          "cost": 487936.93
+        },
+        "0_02": {
+          "emissions": 5872.72,
+          "cost": 492767.98
+        },
+        "0_03": {
+          "emissions": 5309.47,
+          "cost": 497599.07
+        },
+        "0_05": {
+          "emissions": 4893.8,
+          "cost": 507261.18
+        },
+        "0_08": {
+          "emissions": 4308.76,
+          "cost": 521754.37
+        },
+        "0_1": {
+          "emissions": 4184.3,
+          "cost": 531203.5
+        }
+      }
+    }
+  },
+  "models/authors/glebbelov/solver-features/iis_unit_commitment.py": {
+    "source": "authors/glebbelov/solver-features/iis_unit_commitment.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 483105.9999999701,
+      "outage_infeasible": true
+    }
+  },
+  "models/authors/glebbelov/solver-features/priced_relaxation.py": {
+    "source": "authors/glebbelov/solver-features/priced_relaxation.ipynb",
+    "kind": "executed",
+    "expected": {
+      "outage_curve": {
+        "10": {
+          "cost": 673760,
+          "short": 588
+        },
+        "30": {
+          "cost": 681168,
+          "short": 232
+        },
+        "100": {
+          "cost": 686068,
+          "short": 118
+        },
+        "300": {
+          "cost": 687748,
+          "short": 104
+        },
+        "1000": {
+          "cost": 687748,
+          "short": 104
+        }
+      },
+      "full_fleet_curve": {
+        "10": {
+          "cost": 483106,
+          "short": 997.0
+        },
+        "20": {
+          "cost": 495974,
+          "short": 313.0
+        },
+        "30": {
+          "cost": 495974,
+          "short": 313.0
+        },
+        "50": {
+          "cost": 504574,
+          "short": 97.0
+        },
+        "100": {
+          "cost": 506638,
+          "short": 74.0
+        },
+        "200": {
+          "cost": 521434,
+          "short": 0.0
+        },
+        "300": {
+          "cost": 521434,
+          "short": 0.0
+        },
+        "1000": {
+          "cost": 521434,
+          "short": 0.0
+        }
+      }
+    }
+  },
+  "models/authors/gomfy/ampl-lecture/intro_to_linear_programming.py": {
+    "source": "authors/gomfy/ampl-lecture/intro_to_linear_programming.ipynb",
+    "kind": "executed",
+    "expected": {
+      "lemonade_stand": {
+        "objective": 15.0,
+        "lemonade": 6
+      },
+      "mulled_wine_stand": {
+        "objective": 16.5
+      }
+    }
+  },
+  "models/authors/gomfy/ampl-lecture/intro_to_optimization.py": {
+    "source": "authors/gomfy/ampl-lecture/intro_to_optimization.ipynb",
+    "kind": "executed",
+    "note": "From 0 the local solvers may stop in different local minima.",
+    "expected": {
+      "not_so_easy": {
+        "objective": 0.75,
+        "x": 0.5
+      },
+      "difficult": {
+        "objective": -0.7491319872837943,
+        "x": 1.2247448713915863
+      },
+      "non_convex_from_0": {
+        "objective": 3.8008140784160975
+      },
+      "non_convex_global": {
+        "objective": 0.0
+      },
+      "non_convex_from_1_5": {
+        "objective": 0.0
+      }
+    }
+  },
+  "models/authors/gomfy/ampl-lecture/network.py": {
+    "source": "authors/gomfy/ampl-lecture/network.ipynb",
+    "kind": "executed",
+    "expected": {
+      "max_flow": 130.0,
+      "shortest_path": 140.0
+    }
+  },
+  "models/authors/gomfy/ampl-lecture/plot_feasible_region.py": {
+    "source": "authors/gomfy/ampl-lecture/plot_feasible_region.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 17.0,
+      "make": {
+        "iced_tea": 8,
+        "lemonade": 6
+      }
+    }
+  },
+  "models/authors/gomfy/ampl-lecture/production_model.py": {
+    "source": "authors/gomfy/ampl-lecture/production_model.ipynb",
+    "kind": "executed",
+    "expected": {
+      "lemonade": 15.0,
+      "mulled_wine": 16.5,
+      "two_seasons": 36.0,
+      "two_seasons_with_cups": 33.4
+    }
+  },
+  "models/authors/gomfy/dev/benders_stoch_floc_3.py": {
+    "source": "authors/gomfy/dev/3_benders_stoch_floc.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 16758018.596250001,
+      "iterations": 3,
+      "open": [
+        "Baton_Rouge_LA",
+        "Baytown_TX",
+        "Beaumont_TX"
+      ]
+    }
+  },
+  "models/authors/gomfy/dev/debug_infeas.py": {
+    "source": "authors/gomfy/dev/debug_infeas.ipynb",
+    "kind": "executed",
+    "note": "AMPL's presolve message 'body <= 4 cannot be >= 5; difference = -1' is the violation of 1.",
+    "expected": {
+      "infeasible": true
+    }
+  },
+  "models/authors/gomfy/dev/floc_1.py": {
+    "source": "authors/gomfy/dev/1_floc.ipynb",
+    "kind": "executed",
+    "note": "Upstream issue: floc_low.dat repeats the medium demand, so the low and medium costs are equal.",
+    "expected": {
+      "low": {
+        "objective": 15966984.865,
+        "open": [
+          "Baton_Rouge_LA",
+          "Baytown_TX"
+        ]
+      },
+      "medium": {
+        "objective": 15966984.865,
+        "open": [
+          "Baton_Rouge_LA",
+          "Baytown_TX"
+        ]
+      },
+      "high": {
+        "objective": 22250711.200000003,
+        "open": [
+          "Baton_Rouge_LA",
+          "Baytown_TX",
+          "Beaumont_TX"
+        ]
+      }
+    }
+  },
+  "models/authors/gomfy/dev/stoch_floc_2.py": {
+    "source": "authors/gomfy/dev/2_stoch_floc.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 16758018.596250001,
+      "open": [
+        "Baton_Rouge_LA",
+        "Baytown_TX",
+        "Beaumont_TX"
+      ]
+    }
+  },
+  "models/authors/gomfy/energy/capacity_expansion.py": {
+    "source": "authors/gomfy/energy/capacity_expansion.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 640.67
+    }
+  },
+  "models/authors/gomfy/energy/unit_commitment.py": {
+    "source": "authors/gomfy/energy/unit_commitment.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 1002540.0
+    }
+  },
+  "models/authors/gomfy/miscellaneous/pricing_and_target_market.py": {
+    "source": "authors/gomfy/miscellaneous/pricing_and_target_market.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 85.0
+    }
+  },
+  "models/template/minimal.py": {
+    "source": "template/minimal.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 549930.0
+    }
+  }
+}

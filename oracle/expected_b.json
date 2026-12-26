@@ -1,0 +1,1156 @@
+{
+ "models/authors/juanjesuslosada/miscellaneous/nonogram.py": {
+  "source": "authors/juanjesuslosada/miscellaneous/nonogram.ipynb",
+  "kind": "published",
+  "note": "Picture printed by cell 6. The model has 2550 variables, more than the AMPL demo licence allows.",
+  "expected": {
+   "grid": [
+    "....XXXXXXXXXXXX....",
+    "...XXXXXXXXXXXXXX...",
+    "...XXXX......XXXX...",
+    "...XXX.XX..XX.XXX...",
+    ".XXXX.X......X.XXXX.",
+    "XX.XX..XX..XX..XX.XX",
+    "X.X.X..XX..XX..X.X.X",
+    "X.X.X...X...X..XXX.X",
+    "X.X.XX........XXXX.X",
+    "X.XXXXX..X.X.XXXXX.X",
+    ".X.XX..........XX.X.",
+    "..XXXX.X....X.XXXX..",
+    "....XX..XXXX..XX....",
+    "....XXX.X..X.XXX....",
+    ".....XX..XX..XX.....",
+    "....XXXX....XXXXX...",
+    "...XXX..XXXX..XXXXX.",
+    "..XXX..........XXXXX",
+    ".XXX...........XXXXX",
+    ".XXX..........XXXXXX"
+   ]
+  }
+ },
+ "models/authors/lentz/api/expand_show.py": {
+  "source": "authors/lentz/api/expand_show.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 88.19999999999997,
+   "buy": {
+    "BEEF": 0,
+    "CHK": 0,
+    "FISH": 0,
+    "HAM": 0,
+    "MCH": 46.66666666666666,
+    "MTL": 0,
+    "SPG": 0,
+    "TUR": 0
+   }
+  }
+ },
+ "models/authors/lentz/gcg/bpp.py": {
+  "source": "authors/lentz/gcg/bpp.ipynb",
+  "kind": "published",
+  "note": "Optimal value 29 printed by GCG, Gurobi and HiGHS (cells 11, 12 and 15); too large for the AMPL demo licence.",
+  "expected": {
+   "objective": 29
+  }
+ },
+ "models/authors/lentz/gcg/cpmp.py": {
+  "source": "authors/lentz/gcg/cpmp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 62.0
+  }
+ },
+ "models/authors/lentz/multiobj/knapsack.py": {
+  "source": "authors/lentz/multiobj/knapsack.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS instead of Gurobi.",
+  "expected": {
+   "total_value": 16.0,
+   "n_items": 2.0,
+   "selected": [
+    "item3",
+    "item4"
+   ]
+  }
+ },
+ "models/authors/lentz/telecom/diverse_routing.py": {
+  "source": "authors/lentz/telecom/diverse_routing.ipynb",
+  "kind": "executed",
+  "note": "Run with a zero MIP gap. With the default gap HiGHS stops at a worse solution for W = 5000 in some versions.",
+  "expected": {
+   "diverse_pair": {
+    "cost": 107.6,
+    "distance": 2216.0,
+    "hops": 4.0
+   },
+   "include_avoid": {
+    "objective": 170.2
+   },
+   "triple_absolute": "infeasible",
+   "triple_maximal": {
+    "0.01": {
+     "objective": 133.4,
+     "cost": 124.5
+    },
+    "0.1": {
+     "objective": 202.3,
+     "cost": 157.8
+    },
+    "1": {
+     "objective": 600.5,
+     "cost": 175.50000000000003
+    },
+    "5": {
+     "objective": 2300.5,
+     "cost": 175.50000000000003
+    },
+    "50": {
+     "objective": 21425.5,
+     "cost": 175.50000000000003
+    },
+    "500": {
+     "objective": 212675.5,
+     "cost": 175.50000000000003
+    },
+    "5000": {
+     "objective": 2125175.5,
+     "cost": 175.50000000000003
+    }
+   }
+  }
+ },
+ "models/authors/mapgccv/callbacks/tsp_simple_cuts_generic.py": {
+  "source": "authors/mapgccv/callbacks/tsp_simple_cuts_generic.ipynb",
+  "kind": "executed",
+  "note": "ulysses22 was run with the subtour loop of the notebook and HiGHS. The value of a280 is the one printed by cell 28 (Gurobi), because that instance exceeds the AMPL demo licence.",
+  "expected": {
+   "ulysses22": {
+    "objective": 75.30970120611255
+   },
+   "a280": {
+    "objective": 2586.769647563161
+   }
+  }
+ },
+ "models/authors/mapgccv/miscellaneous/sudoku.py": {
+  "source": "authors/mapgccv/miscellaneous/sudoku.ipynb",
+  "kind": "executed",
+  "note": "MIP formulation solved with HiGHS; the CP version gives the same.",
+  "expected": {
+   "objective": 6.0
+  }
+ },
+ "models/authors/marcos-dv/educational/Employee_Scheduling.py": {
+  "source": "authors/marcos-dv/educational/Employee_Scheduling.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS instead of Gurobi.",
+  "expected": {
+   "any_days_off": {
+    "objective": 246100.0
+   },
+   "consecutive_days_off": {
+    "objective": 259100.0
+   }
+  }
+ },
+ "models/authors/marcos-dv/educational/NFL_Team_Rating.py": {
+  "source": "authors/marcos-dv/educational/NFL_Team_Rating.ipynb",
+  "kind": "executed",
+  "note": "Run with Ipopt instead of Gurobi.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 30972.988107638863,
+   "home_advantage": 3.1054687500250573,
+   "rating": {
+    "Arizona Cardinals": 91.44565972221997,
+    "Atlanta Falcons": 82.23836805555493,
+    "Baltimore Ravens": 81.46597222222353,
+    "Buffalo Bills": 81.78888888888933,
+    "Carolina Panthers": 94.20364583333098,
+    "Chicago Bears": 80.86979166666818,
+    "Cincinnati Bengals": 90.3496527777777,
+    "Cleveland Browns": 77.31006944444657,
+    "Dallas Cowboys": 84.31041666666724,
+    "Denver Broncos": 96.3699652777764,
+    "Detroit Lions": 83.35763888889005,
+    "Green Bay Packers": 81.89097222222361,
+    "Houston Texans": 77.41545138888965,
+    "Indianapolis Colts": 89.03524305555443,
+    "Jacksonville Jaguars": 73.90121527777934,
+    "Kansas City Chiefs": 91.07795138888831,
+    "Miami Dolphins": 84.16180555555547,
+    "Minnesota Vikings": 78.38402777777965,
+    "New England Patriots": 90.88923611111011,
+    "New Orleans Saints": 93.76996527777541,
+    "New York Giants": 79.60243055555684,
+    "New York Jets": 78.91458333333428,
+    "Oakland Raiders": 77.01475694444605,
+    "Philadelphia Eagles": 86.85381944444468,
+    "Pittsburgh Steelers": 83.04687500000115,
+    "St. Louis Rams": 87.22170138888725,
+    "San Diego Chargers": 87.65642361111085,
+    "San Francisco 49ers": 95.1345486111085,
+    "Seattle Seahawks": 98.04427083333036,
+    "Tampa Bay Buccaneers": 82.32725694444369,
+    "Tennessee Titans": 84.22690972222193,
+    "Washington Redskins": 75.72048611111322
+   }
+  }
+ },
+ "models/authors/marcos-dv/educational/refinery-production.py": {
+  "source": "authors/marcos-dv/educational/refinery-production.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 860275.862068966,
+   "consumption": {
+    "crude 1": 26206.89655172413,
+    "crude 2": 6896.551724137932
+   },
+   "production": {
+    "gasoline": 24000.0,
+    "kerosine": 2000.0,
+    "fuel oil": 5103.448275862069,
+    "residual": 2000.0
+   },
+   "capacity_price": {
+    "gasoline": 13.965517241379331,
+    "kerosine": 262.551724137931,
+    "fuel oil": 0.0,
+    "residual": 0.0
+   }
+  }
+ },
+ "models/authors/marcos-dv/finance/finance_opt_example_3_1.py": {
+  "source": "authors/marcos-dv/finance/finance_opt_example_3_1.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 2305.69164800379,
+   "bonds": {
+    "b1": 0,
+    "b2": 11.21495327102804,
+    "b3": 0,
+    "b4": 6.63384512683578,
+    "b5": 0,
+    "b6": 0,
+    "b7": 0,
+    "b8": 6.008683621172317,
+    "b9": 0,
+    "b10": 0
+   },
+   "dual": [
+    0.8387096774193549,
+    0.838709677419355,
+    0.838709677419355,
+    0.6964573732718893,
+    0.6964573732718894,
+    0.6302494724148326
+   ],
+   "rate": [
+    0.1923076923076923,
+    0.09192842819833746,
+    0.06038306207109678,
+    0.09465273090416892,
+    0.0750312573843761,
+    0.07997719481718946
+   ]
+  }
+ },
+ "models/authors/marcos-dv/geometry/largest_small_polygon.py": {
+  "source": "authors/marcos-dv/geometry/largest_small_polygon.ipynb",
+  "kind": "executed",
+  "note": "Local optima. The cartesian model with 10 and 11 sides ends in different local optima depending on the solver (notebook: 0.73360 and 0.75219, this port: 0.74914 and 0.75184), so only 12 sides are compared for it.",
+  "expected": {
+   "polar": {
+    "10": 0.749137327080196,
+    "11": 0.7587484213086266,
+    "12": 0.7607298466428389
+   },
+   "cartesian": {
+    "12": 0.7542668674915548
+   }
+  }
+ },
+ "models/authors/marcos-dv/hashcode/practice_problem.py": {
+  "source": "authors/marcos-dv/hashcode/practice_problem.ipynb",
+  "kind": "executed",
+  "note": "Inputs a and b were run by changing the letter in the notebook.",
+  "expected": {
+   "a": {
+    "by_ingredients": 2.0,
+    "by_clique": 2.0
+   },
+   "b": {
+    "by_ingredients": 5.0
+   },
+   "c": {
+    "by_ingredients": 5.0,
+    "by_clique": 5.0
+   }
+  }
+ },
+ "models/authors/marcos-dv/location/p_median.py": {
+  "source": "authors/marcos-dv/location/p_median.ipynb",
+  "kind": "executed",
+  "expected": {
+   "50x8": {
+    "objective": 1061.7418075273506
+   },
+   "21x7": {
+    "objective": 566.7635717738623
+   }
+  }
+ },
+ "models/authors/marcos-dv/miscellaneous/hospitals_residents.py": {
+  "source": "authors/marcos-dv/miscellaneous/hospitals_residents.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 7.0
+  }
+ },
+ "models/authors/marcos-dv/miscellaneous/predict_avocado.py": {
+  "source": "authors/marcos-dv/miscellaneous/predict_avocado.ipynb",
+  "kind": "executed",
+  "note": "Run with SCIP instead of Gurobi.",
+  "expected": {
+   "objective": 1712697.3408997373
+  }
+ },
+ "models/authors/marcos-dv/miscellaneous/predict_demand_simple.py": {
+  "source": "authors/marcos-dv/miscellaneous/predict_demand_simple.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS instead of Gurobi.",
+  "expected": {
+   "objective": 862.183783783784,
+   "predicted_demand": 107.77297297297295
+  }
+ },
+ "models/authors/marcos-dv/energy/unit_commitment_minlp_mp2nl.py": {
+  "source": "authors/marcos-dv/energy/unit_commitment_minlp_mp2nl.ipynb",
+  "kind": "executed",
+  "note": "The notebook was run for the first 12 hours with SCIP instead of Knitro, whose solution is only local. AMPL reports the cost after the 10 % degradation, so the cheapest cost is this value divided by 1.1.",
+  "expected": {
+   "cost": 37943.03488392193,
+   "emissions": 921.3110832552667
+  }
+ },
+ "models/authors/marcos-dv/miscellaneous/emulate_multiobjective.py": {
+  "source": "authors/marcos-dv/miscellaneous/emulate_multiobjective.ipynb",
+  "kind": "executed",
+  "note": "The notebook was run for the first 8 hours (demo licence) with SCIP instead of Knitro, and with the slack of 1e-6 on the cost bound that the port uses. The emissions are sensitive to its tolerance.",
+  "rtol": 1e-05,
+  "expected": {
+   "cost": 24934.54635508718,
+   "emissions": 796.9616933996676
+  }
+ },
+ "models/authors/marcos-dv/miscellaneous/snapshot.py": {
+  "source": "authors/marcos-dv/miscellaneous/snapshot.ipynb",
+  "kind": "executed",
+  "note": "The model of the notebook was run for the first 3 hours (demo licence) with SCIP instead of Gurobi. The saved output for 1200 hours is a time limit solution (1.9154e6 with a gap of 1.3 %).",
+  "expected": {
+   "objective": 4862.8200440012
+  }
+ },
+ "models/authors/nfbvs/opf/opf0.py": {
+  "source": "authors/nfbvs/opf/opf0.ipynb",
+  "kind": "executed",
+  "note": "Reference: the matrices that the AMPL model of the notebook computes.",
+  "expected": {
+   "G": {
+    "1,1": 1.067087315579475,
+    "1,3": -1.067087315579475,
+    "2,2": 5.660377358490567,
+    "2,4": -5.660377358490567,
+    "3,1": -1.067087315579475,
+    "3,3": 1.4112049626382985,
+    "3,4": -0.09360650105773649,
+    "4,2": -5.660377358490567,
+    "4,3": -0.4938226370331893,
+    "4,4": 5.95449500554939
+   },
+   "B": {
+    "1,1": -10.040622931551763,
+    "1,2": 3.3333333333333335,
+    "1,3": 6.727289598218428,
+    "2,1": 3.3333333333333335,
+    "2,2": -33.217012578616355,
+    "2,4": 30.18867924528302,
+    "3,1": 6.727289598218428,
+    "3,3": -13.78467157141587,
+    "3,4": 3.8336823258977657,
+    "3,5": 3.188775510204082,
+    "4,2": 30.18867924528302,
+    "4,3": 3.8028964692842693,
+    "4,4": -36.00720865704773,
+    "4,5": 2,
+    "5,3": 3.188775510204082,
+    "5,4": 2,
+    "5,5": -5.125
+   }
+  }
+ },
+ "models/authors/nfbvs/opf/opf1.py": {
+  "source": "authors/nfbvs/opf/opf1.ipynb",
+  "kind": "executed",
+  "expected": {
+   "voltage": {
+    "1": 1.0,
+    "2": 0.9830282498409483,
+    "3": 0.964,
+    "4": 0.97,
+    "5": 0.9500509480134735
+   },
+   "angle": {
+    "1": 0.0,
+    "2": -7.490976659691705,
+    "3": -4.217125248678784,
+    "4": -8.196172841321731,
+    "5": -8.634064600322512
+   },
+   "P": {
+    "1": 0.9452823836116764,
+    "2": 0.0,
+    "3": 0.195,
+    "4": -0.842,
+    "5": -0.239
+   },
+   "Q": {
+    "1": 0.24863417663854204,
+    "2": 0.0,
+    "3": -0.07586005079147352,
+    "4": -0.19668566483511818,
+    "5": -0.129
+   }
+  }
+ },
+ "models/authors/nfbvs/opf/opf2.py": {
+  "source": "authors/nfbvs/opf/opf2.ipynb",
+  "kind": "executed",
+  "rtol": 0.0001,
+  "expected": {
+   "objective": 0.4041438306866765,
+   "voltage": {
+    "1": 1.0,
+    "2": 0.9826966867693465,
+    "3": 0.964150396834712,
+    "4": 0.9696356788369621,
+    "5": 0.9500002681370272
+   },
+   "angle": {
+    "1": 0.0,
+    "2": -7.4982403163988325,
+    "3": -4.223082075126028,
+    "4": -8.20415728985705,
+    "5": -8.640601675969465
+   },
+   "PG": {
+    "1": 0.9461447496022446,
+    "3": 0.1946540065941055,
+    "4": 0.057508864488181724
+   },
+   "QG": {
+    "1": 0.24870624329741897,
+    "3": -0.07220774148137434,
+    "4": 0.1999977481095547
+   }
+  }
+ },
+ "models/authors/nfbvs/opf/opf3.py": {
+  "source": "authors/nfbvs/opf/opf3.ipynb",
+  "kind": "executed",
+  "rtol": 0.0001,
+  "expected": {
+   "objective": 0.3833375042493953,
+   "angle": {
+    "1": 0.0,
+    "2": -8.06893736508582,
+    "3": -3.588808595283904,
+    "4": -8.929624017361641,
+    "5": -8.286510798789609
+   },
+   "PG": {
+    "1": 0.9014077900316049,
+    "3": 0.18750002108435276,
+    "4": 0.050092188884042224
+   }
+  }
+ },
+ "models/authors/nfbvs/opf/opf4.py": {
+  "source": "authors/nfbvs/opf/opf4.ipynb",
+  "kind": "executed",
+  "rtol": 0.0001,
+  "expected": {
+   "objective": 0.40165956437302713,
+   "phase_angle_3_4": 12.375281472649624,
+   "voltage_ratio_3_5": 0.9500051782266427,
+   "voltage": {
+    "1": 1.0,
+    "2": 0.9808244588035278,
+    "3": 0.9567032811863765,
+    "4": 0.9676510347743861,
+    "5": 0.9589424956307011
+   },
+   "PG": {
+    "1": 0.9467236661135608,
+    "3": 0.19152146589120123,
+    "4": 0.05307166212029752
+   },
+   "QG": {
+    "1": 0.3866883090034766,
+    "3": -0.12662703100779027,
+    "4": 0.19999405600712447
+   }
+  }
+ },
+ "models/authors/nfbvs/pglib_uc/pglib_uc.py": {
+  "source": "authors/nfbvs/pglib_uc/pglib_uc.ipynb",
+  "kind": "executed",
+  "note": "The small instance was run with the code of the notebook and HiGHS (the full one exceeds the AMPL demo licence).",
+  "expected": {
+   "small": {
+    "objective": 193574.76185679418
+   }
+  }
+ },
+ "models/authors/nfbvs/newsvendor/newsvendor.py": {
+  "source": "authors/nfbvs/newsvendor/newsvendor.ipynb",
+  "kind": "executed",
+  "note": "With 10000 samples: values printed in cells 14, 19, 29 and 34. With 200 samples: notebook run with HiGHS.",
+  "expected": {
+   "10000": {
+    "expected": {
+     "objective": 4622.357933244379
+    },
+    "worst_case": {
+     "objective": 504.4077487017854
+    },
+    "cvar": {
+     "objective": -3078.691635183291
+    },
+    "mixture": {
+     "objective": 3647.6039869767988
+    }
+   },
+   "200": {
+    "expected": {
+     "objective": 4638.808118309612
+    },
+    "worst_case": {
+     "objective": 1552.04948601129
+    },
+    "value_at_risk": {
+     "objective": 4337.428777093799
+    },
+    "cvar": {
+     "objective": -1777.3203426152606
+    },
+    "mixture": {
+     "objective": 3143.3475054903256
+    }
+   }
+  }
+ },
+ "models/authors/nfbvs/multiprocessing/multiproc.py": {
+  "source": "authors/nfbvs/multiprocessing/multiproc.ipynb",
+  "kind": "published",
+  "note": "Objectives printed by cell 8; the models have 40000 variables, more than the AMPL demo licence allows.",
+  "expected": {
+   "objective": [
+    3525.832209279827,
+    3524.356178682977,
+    3541.325355197152,
+    3565.9342984444384,
+    3585.2380403500324,
+    3402.66236960429,
+    3265.1446466955886,
+    3390.28915038965,
+    3422.6281549721944,
+    3290.5810949315205,
+    3233.292842109562,
+    3282.2282040925375
+   ]
+  }
+ },
+ "models/authors/marcos-dv/energy/ampl_power.py": {
+  "source": "authors/marcos-dv/energy/ampl_power.ipynb",
+  "kind": "executed",
+  "note": "Run with amplpower 0.0.45, HiGHS for the DC and Ipopt for the AC models.",
+  "expected": {
+   "dc": {
+    "objective": 5216.026607747272
+   },
+   "ac_rectangular": {
+    "objective": 5296.686203142101
+   },
+   "ac_polar": {
+    "objective": 5296.6862022315545
+   }
+  }
+ },
+ "models/authors/mukeshwaran/Notebook_1_Portfolio_Optimization_Commodities.py": {
+  "source": "authors/mukeshwaran/Notebook_1_Portfolio_Optimization_Commodities.ipynb",
+  "kind": "executed",
+  "note": "Run with the synthetic prices of the notebook and SCIP instead of Gurobi.",
+  "rtol": 1e-05,
+  "expected": {
+   "mean_variance": {
+    "objective": 0.0016067656314201228
+   },
+   "risk_parity": {
+    "objective": 0.9038427813081069
+   },
+   "max_sharpe": {
+    "objective": -0.8208775300644632
+   }
+  }
+ },
+ "models/authors/mukeshwaran/Notebook_2_Pairs_Trading_Strategy_Optimization.py": {
+  "source": "authors/mukeshwaran/Notebook_2_Pairs_Trading_Strategy_Optimization.ipynb",
+  "kind": "derived",
+  "note": "Global maximum of the function of two variables in cell 19: best point of a grid that is refined around it. The samples in data/ were made with the synthetic prices; the saved output is for downloaded prices.",
+  "expected": {
+   "AAPL_MSFT": {
+    "objective": -0.11929966845744498
+   },
+   "GOOGL_META": {
+    "objective": -0.9573009437275257
+   },
+   "XOM_CVX": {
+    "objective": -0.9324161441648823
+   },
+   "AMZN_WMT": {
+    "objective": -1.2891606068140657
+   },
+   "PG_UL": {
+    "objective": -1.3100126874487537
+   },
+   "KO_PEP": {
+    "objective": -1.1390491532228646
+   },
+   "INTC_AMD": {
+    "objective": -0.9312253095809255
+   },
+   "TSLA_NIO": {
+    "objective": -0.9664006892278929
+   },
+   "BMY_LLY": {
+    "objective": -2.5344329967232744
+   },
+   "V_MA": {
+    "objective": -0.8035077179102453
+   }
+  }
+ },
+ "models/authors/mukeshwaran/Notebook_3_Porfolio_Optimization_Sector_ETF.py": {
+  "source": "authors/mukeshwaran/Notebook_3_Porfolio_Optimization_Sector_ETF.ipynb",
+  "kind": "executed",
+  "note": "Run with the synthetic prices of the notebook and Ipopt instead of Gurobi (convex).",
+  "rtol": 1e-05,
+  "atol": 1e-09,
+  "expected": {
+   "minimum_variance": {
+    "objective": 5.057142011765964e-05
+   },
+   "mean_variance": {
+    "objective": 0.0018546232013250316
+   }
+  }
+ },
+ "models/authors/mukeshwaran/Notebook_4_Porfolio_Optimization_Risk_Strategies.py": {
+  "source": "authors/mukeshwaran/Notebook_4_Porfolio_Optimization_Risk_Strategies.ipynb",
+  "kind": "executed",
+  "note": "Run with the synthetic prices of the notebook and HiGHS instead of Gurobi.",
+  "expected": {
+   "semivariance": {
+    "objective": 0.0021968893635961177
+   },
+   "cvar": {
+    "objective": 0.012420269866063826
+   },
+   "cdar": {
+    "objective": 0.05809439758814815
+   }
+  }
+ },
+ "models/authors/marcos-dv/puzzles/magic_sequences.py": {
+  "source": "authors/marcos-dv/puzzles/magic_sequences.ipynb",
+  "kind": "published",
+  "note": "Sequences printed by cells 6 and 21. The loop of cell 21 (up to 24) finds a second sequence only for n = 4.",
+  "expected": {
+   "sequence": {
+    "5": [
+     2,
+     1,
+     2,
+     0,
+     0
+    ],
+    "7": [
+     3,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "8": [
+     4,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "9": [
+     5,
+     2,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "2": null,
+    "3": null,
+    "6": null
+   },
+   "several": {
+    "4": [
+     [
+      1,
+      2,
+      1,
+      0
+     ],
+     [
+      2,
+      0,
+      2,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "models/authors/marcos-dv/puzzles/sudoku_gen.py": {
+  "source": "authors/marcos-dv/puzzles/sudoku_gen.ipynb",
+  "kind": "executed",
+  "note": "The notebook was run with random.seed(1) before the shuffle.",
+  "expected": {
+   "template": [
+    ".2.4....9",
+    "....891.3",
+    "........6",
+    "2....4...",
+    ".6...7.3.",
+    ".9.23.5.4",
+    ".1.6..9.8",
+    "..5......",
+    "..83...4."
+   ]
+  }
+ },
+ "models/authors/marcos-dv/routing/vrp_fptw.py": {
+  "source": "authors/marcos-dv/routing/vrp_fptw.ipynb",
+  "kind": "executed",
+  "note": "The notebook was run with HiGHS on the random instance in data/.",
+  "expected": {
+   "objective": 57.76000000000001
+  }
+ },
+ "models/authors/marcos-dv/scheduling/containers_scheduling.py": {
+  "source": "authors/marcos-dv/scheduling/containers_scheduling.ipynb",
+  "kind": "published",
+  "note": "Objective of the first instance printed by cell 8; with its logical constraints the model exceeds the demo licence.",
+  "expected": {
+   "objective": 10.21818182
+  }
+ },
+ "models/authors/marcos-dv/scheduling/labs_scheduling.py": {
+  "source": "authors/marcos-dv/scheduling/labs_scheduling.ipynb",
+  "kind": "executed",
+  "note": "Run with a zero MIP gap, and with a binary variable instead of the expression `if y[t,c] <= 1 then 0 else 1`, because AMPL counts the latter as nonlinear and the demo licence is smaller for that. For the second order, the saved output shows 8 extra usages, one more than optimal.",
+  "expected": {
+   "usage_first": {
+    "extra_usages": 1,
+    "delay": 107
+   },
+   "delay_first": {
+    "extra_usages": 7,
+    "delay": 77
+   }
+  }
+ },
+ "models/authors/marcos-dv/supply_chain/supply_chain_simple_routes.py": {
+  "source": "authors/marcos-dv/supply_chain/supply_chain_simple_routes.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 229849.99999999997
+  }
+ },
+ "models/authors/marcos-dv/supply_chain/warehouse_location.py": {
+  "source": "authors/marcos-dv/supply_chain/warehouse_location.ipynb",
+  "kind": "executed",
+  "note": "Run with random.seed(1) before the coordinates are drawn.",
+  "expected": {
+   "objective": 58046.788634386336,
+   "open": [
+    "S9",
+    "S10"
+   ]
+  }
+ },
+ "models/authors/marcos-dv/tutorials/PATH_solver_example.py": {
+  "source": "authors/marcos-dv/tutorials/PATH_solver_example.ipynb",
+  "kind": "executed",
+  "note": "The LP was run with HiGHS. The equilibrium has the same cost and levels (saved output of cell 11: 6808640).",
+  "expected": {
+   "lp": {
+    "objective": 6808640.552995391,
+    "level": {
+     "P1": 0,
+     "P1a": 1555.299539170507,
+     "P2": 0,
+     "P2a": 0,
+     "P2b": 0,
+     "P3": 147.4654377880184,
+     "P3c": 1889.400921658986,
+     "P4": 0
+    },
+    "price": {
+     "AA1": 16.70506912442396,
+     "AC1": 5.445852534562212,
+     "BC1": 57.81797235023041,
+     "BC2": 0.0,
+     "NA2": 0.0,
+     "NA3": 0.0
+    }
+   },
+   "equilibrium": {
+    "cost": 6808640.552995391,
+    "level": {
+     "P1": 0,
+     "P1a": 1555.299539170507,
+     "P2": 0,
+     "P2a": 0,
+     "P2b": 0,
+     "P3": 147.4654377880184,
+     "P3c": 1889.400921658986,
+     "P4": 0
+    },
+    "price": {
+     "AA1": 16.70506912442396,
+     "AC1": 5.445852534562212,
+     "BC1": 57.81797235023041,
+     "BC2": 0.0,
+     "NA2": 0.0,
+     "NA3": 0.0
+    }
+   }
+  }
+ },
+ "models/authors/marcos-dv/tutorials/diagnose_infeasibility.py": {
+  "source": "authors/marcos-dv/tutorials/diagnose_infeasibility.ipynb",
+  "kind": "published",
+  "note": "Cell 12 lists B2 and NA. The bounds of the foods in the subset are not unique and are not compared.",
+  "expected": {
+   "infeasible_subset": {
+    "Diet": [
+     "B2 lower",
+     "NA upper"
+    ]
+   }
+  }
+ },
+ "models/authors/marcos-dv/tutorials/identify_active_constraints.py": {
+  "source": "authors/marcos-dv/tutorials/identify_active_constraints.ipynb",
+  "kind": "executed",
+  "note": "Second value: same AMPL model without the drop statement.",
+  "expected": {
+   "resources_dropped": {
+    "objective": 3362.5
+   },
+   "all_constraints": {
+    "objective": 3362.5
+   }
+  }
+ },
+ "models/authors/marcos-dv/tutorials/solution_pool.py": {
+  "source": "authors/marcos-dv/tutorials/solution_pool.ipynb",
+  "kind": "derived",
+  "note": "Dynamic programming over the items that keeps the five best values for each number of units. The best one is the optimal value printed in the notebook (27061).",
+  "expected": {
+   "objective": [
+    27061,
+    27061,
+    27061,
+    27061,
+    27061
+   ]
+  }
+ },
+ "models/authors/mikhail/Advertisement/Advertising_campaign_colab.py": {
+  "source": "authors/mikhail/Advertisement/Advertising_campaign_colab.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS for each of the three objectives.",
+  "expected": {
+   "total_audience": {
+    "objective": 9528166.666666668
+   },
+   "target_audience": {
+    "objective": 612291.6666666666
+   },
+   "target_conversion": {
+    "objective": 32164.700000000004
+   }
+  }
+ },
+ "models/authors/mikhail/Advertisement/TV_Advertisement_campaign_GRP_TRP.py": {
+  "source": "authors/mikhail/Advertisement/TV_Advertisement_campaign_GRP_TRP.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS instead of CBC.",
+  "expected": {
+   "objective": 392.1201301802101,
+   "x": {
+    "TV-6": 104.8371890282278,
+    "TV-7": 9.41088312432504,
+    "TV-1": 15.6848052072084,
+    "TV-2": 181.2501751599159,
+    "TV-3": 8.713780670671323,
+    "TV-4": 11.20343229086315,
+    "TV-5": 60.99646469469937
+   }
+  }
+ },
+ "models/authors/mikhail/Petroleum_refining/oil_refining.py": {
+  "source": "authors/mikhail/Petroleum_refining/oil_refining.ipynb",
+  "kind": "executed",
+  "note": "The `if` expressions of the model were replaced by binary variables (AMPL counts them as nonlinear and the demo licence is smaller for that). Same value as in the saved output.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 2783808.1562958895
+  }
+ },
+ "models/authors/mikhail/Petroleum_refining/oil_refining_ampl_only.py": {
+  "source": "authors/mikhail/Petroleum_refining/oil_refining_ampl_only.ipynb",
+  "kind": "executed",
+  "note": "The `if` expressions of the model were replaced by binary variables (AMPL counts them as nonlinear and the demo licence is smaller for that). Same value as in the saved output.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 685848.7719659874
+  }
+ },
+ "models/authors/mikhail/Medicine/Dual-Donor_Organ_Exchange.py": {
+  "source": "authors/mikhail/Medicine/Dual-Donor_Organ_Exchange.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 5.0
+  }
+ },
+ "models/authors/mikhail/Demand_elasticity/demand_elasticity.py": {
+  "source": "authors/mikhail/Demand_elasticity/demand_elasticity.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS instead of CPLEX and CBC.",
+  "expected": {
+   "node": {
+    "objective": 22.0
+   },
+   "step": {
+    "objective": 24.0
+   },
+   "piecewise": {
+    "objective": 23.0
+   },
+   "piecewise_interpolated": {
+    "objective": 22.0
+   }
+  }
+ },
+ "models/authors/mikhail/Inverse_cost/Inverse_cost.py": {
+  "source": "authors/mikhail/Inverse_cost/Inverse_cost.ipynb",
+  "kind": "executed",
+  "note": "Run with SCIP instead of Gurobi. Alternative optima exist.",
+  "expected": {
+   "objective": 7.999999980585705
+  }
+ },
+ "models/authors/mikhail/Concrete_plant/Conveyor_curing.py": {
+  "source": "authors/mikhail/Concrete_plant/Conveyor_curing.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS on the instance in data/. The notebook takes the dual value of the last week only as the price of an item and stops too early (198 pallets); the sum over the weeks was used. The integer solution depends on the patterns found and is not compared. Second model: first four weeks, zero gap.",
+  "rtol": 2e-06,
+  "expected": {
+   "patterns": {
+    "relaxation": 187.4318181818182
+   },
+   "chamber": {
+    "objective": 115274.21839187115
+   }
+  }
+ },
+ "models/authors/mikhail/Building_developer/building_developer.py": {
+  "source": "authors/mikhail/Building_developer/building_developer.ipynb",
+  "kind": "published",
+  "note": "Objective printed by CBC in cell 18 (gap 0).",
+  "expected": {
+   "objective": 2346865.99429325
+  }
+ },
+ "models/authors/mikhail/Project_management/Investment_project.py": {
+  "source": "authors/mikhail/Project_management/Investment_project.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS. The saved output of the notebook (10703800) belongs to other data than the current tasks.csv.",
+  "expected": {
+   "objective": 10560489.31007626,
+   "last_day": 2220.0
+  }
+ },
+ "models/authors/mikhail/Utilities_networks/Smart_pipeline_diagnostics.py": {
+  "source": "authors/mikhail/Utilities_networks/Smart_pipeline_diagnostics.ipynb",
+  "kind": "executed",
+  "note": "Run with HiGHS, once for each of the two objectives.",
+  "expected": {
+   "longest": {
+    "objective": 1006.5000000000001
+   },
+   "cheapest": {
+    "objective": 1642200.0
+   }
+  }
+ },
+ "models/authors/mikhail/Retail/supplier_payment_schemes.py": {
+  "source": "authors/mikhail/Retail/supplier_payment_schemes.ipynb",
+  "kind": "executed",
+  "note": "The small instance was run with HiGHS. The full one exceeds the AMPL demo licence and has no saved objective.",
+  "expected": {
+   "small": {
+    "objective": 3312.661219268635
+   }
+  }
+ },
+ "models/authors/mikhail/StaffChain/staff_schedule.py": {
+  "source": "authors/mikhail/StaffChain/staff_schedule.ipynb",
+  "kind": "executed",
+  "note": "The notebook was run with HiGHS for two pharmacies, four employees and seven days.",
+  "expected": {
+   "objective": 1602.9081837727758
+  }
+ },
+ "models/authors/jpbohorquez/bess/bess.py": {
+  "source": "authors/jpbohorquez/bess/bess.ipynb",
+  "kind": "executed",
+  "note": "Year of case 2: objective printed in cell 29 (gap 0). First 120 hours: notebook run with SCIP and a zero gap; the months without hours are left out.",
+  "expected": {
+   "year_case_2": {
+    "objective": 232035.358441
+   },
+   "case_1": {
+    "objective": 64416.11917511466
+   },
+   "case_2": {
+    "objective": 45305.288275822466
+   },
+   "case_3": {
+    "objective": 46333.102460797214
+   }
+  }
+ },
+ "models/authors/jpbohorquez/generation_portfolio/generation_portfolio.py": {
+  "source": "authors/jpbohorquez/generation_portfolio/generation_portfolio.ipynb",
+  "kind": "executed",
+  "note": "First 48 hours: notebook run with HiGHS. The value of the year agrees with the rounded one printed in cell 33 (782.52 MUSD, compared in the test through 'year_musd').",
+  "expected": {
+   "year_musd": 782.52,
+   "two_days": {
+    "objective": 2870485.9705279362
+   }
+  }
+ },
+ "models/authors/jpbohorquez/uc-colombia/unit_commitment_colombia.py": {
+  "source": "authors/jpbohorquez/uc-colombia/unit_commitment_colombia.ipynb",
+  "kind": "executed",
+  "note": "Whole day: objectives printed in cells 36 and 37 (the second with a gap of 9.2e-5, but GAMSPy confirms it with a gap of 1e-6). Eleven plants: models of cells 33 and 34 run with HiGHS and a zero gap.",
+  "expected": {
+   "energy": {
+    "objective": 25326679.68518981
+   },
+   "energy_and_reserve": {
+    "objective": 26331094.476067208
+   },
+   "small_energy": {
+    "objective": 7915468.9813435925
+   },
+   "small_energy_and_reserve": {
+    "objective": 8559422.410548924
+   }
+  }
+ },
+ "models/authors/mapgccv/finance/efficient_frontier.py": {
+  "source": "authors/mapgccv/finance/efficient_frontier.ipynb",
+  "kind": "executed",
+  "note": "Run on the synthetic data in data/ with Ipopt instead of CPLEX.",
+  "rtol": 1e-06,
+  "atol": 1e-12,
+  "expected": {
+   "returns": [
+    0.001636089914546571,
+    0.0016556354208399813,
+    0.0016751809240947632,
+    0.001694726428024816,
+    0.0017142719303046897,
+    0.0017338174344710753,
+    0.001753362938671225,
+    0.0017729084428906657,
+    0.0017924539471221642,
+    0.0018119994513617007,
+    0.0018315449556068643,
+    0.0018510904598561199,
+    0.0018706359641087705,
+    0.0018901814701831176,
+    0.001909726974440154,
+    0.0019292724786901872,
+    0.0019488179829048194,
+    0.0019683634871472564,
+    0.001987908991384256,
+    0.0020074544956389545,
+    0.0020269999999999616
+   ],
+   "variances": [
+    9.938885744803519e-05,
+    9.943271568824733e-05,
+    9.95642903812605e-05,
+    9.978358153616642e-05,
+    0.00010009058912031163,
+    0.00010048531319084278,
+    0.00010096775372325907,
+    0.00010153791071757143,
+    0.00010219578417377666,
+    0.00010294137409187346,
+    0.00010377468047186363,
+    0.00010469570331376744,
+    0.0001057040482721462,
+    0.0001067958695677757,
+    0.00010797019360972527,
+    0.00010923606252580845,
+    0.00011107776870507062,
+    0.00011402167088338678,
+    0.0001192412105070781,
+    0.00013532834573541517,
+    0.0003295509999999197
+   ]
+  }
+ },
+ "models/authors/mapgccv/miscellaneous/Dynamic_routing_example.py": {
+  "source": "authors/mapgccv/miscellaneous/Dynamic_routing_example.ipynb",
+  "kind": "executed",
+  "note": "Functions of the notebook run without the map until no subtour is left.",
+  "expected": {
+   "objective": 40763.0
+  }
+ }
+}
